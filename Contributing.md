@@ -52,21 +52,3 @@ In the commandline, type `grunt`. This will clean up and combine all the SVG ico
 ![Icon Template](https://cldup.com/AdRe2pH1mz.png)
 
 Use the `icon-template.ai` file to create a balanced icon for the Gridicon set. Guides are set up for common shapes such as square, circle, and rectangles.
-
-## Committers
-
-If you'd like to contribute an icon, but are unable to bake the sprite with grunt, or upload it, you can ping someone on this list and they'll help you compile and deploy:
-
-- Joen
-- Kevin
-- Michael
-- Filipe
-- Davide
-- Dave W.
-
-
-## Todo
-
-- implement svgo (grunt-svgmin) for compression
-- implement search and permalinks in demo page
-- find alternative to picking Style Properties in exporting -- a grunt cleaner that doesn't just remove the entire style block in other words
