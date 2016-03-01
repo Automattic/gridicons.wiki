@@ -1,0 +1,32 @@
+This icon set uses some tools to automate the building process. Here are the instructions for:
+
+* svg-min, React, svg-sprite
+* pdf
+
+
+## Standard Install: to Generate svg-min, React and svg-sprite
+
+1. Go to http://nodejs.org/ and press "Install". Follow instructions.
+2. Open a terminal. Change to your Gridicons directory. Type `npm install`
+3. Now type `npm install -g grunt-cli`
+
+
+## Extra Install: to Generate pdf
+
+Gridicons comes with a shell-script that will make highly optimized 1:1 size PDF versions of every SVG found in `svg-min`. These are not automatically make by the grunt script.
+
+You need to have CairoSVG installed:
+
+```
+sudo easy_install pip
+sudo pip install cairosvg
+brew install cairo
+```
+
+To make PDF versions, open a commandline in the gridicons directory type:
+
+`sh makepdfs.sh`
+
+Now every icon in the `svg-min` folder will have been converted to PDFs in the `pdf` folder.
+
+Since this script isn't automatically run by `grunt` (due to the extra dependencies not installed by `npm install`), we should just run this script every once in a while (when you need a PDF icon that isn't baked, basically).
