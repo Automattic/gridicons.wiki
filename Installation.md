@@ -7,8 +7,17 @@ This icon set uses some tools to automate the building process. Here are the ins
 ## Standard Install: to Generate svg-min, React and svg-sprite
 
 1. Go to http://nodejs.org/ and press "Install". Follow instructions.
-2. Open a terminal. Change to your Gridicons directory. Type `npm install`
-3. Now type `npm install -g grunt-cli`
+2. Open a terminal window. Change to your Gridicons git folder.
+3. Type `npm install -g grunt-cli` to install Grunt.
+4. Type `npm install` to install Gridicons build libraries.
+5. **Done!** 
+
+You're ready to build the set by typing `grunt` in the Gridicons folder.
+
+_Note: If something doesn't work, first thing check you have `grunt` and `grunt-svgstore` installed (also might require `grunt-svgmin`). Type `npm ls` in the Gridicons folder to see the full list._
+ 
+  
+  
 
 
 ## Extra Install: to Generate pdf
