@@ -39,3 +39,8 @@ To make PDF versions, open a commandline in the gridicons directory type:
 Now every icon in the `svg-min` folder will have been converted to PDFs in the `pdf` folder.
 
 Since this script isn't automatically run by `grunt` (due to the extra dependencies not installed by `npm install`), we should just run this script every once in a while (when you need a PDF icon that isn't baked, basically).
+
+**Note**: `cairosvg` outputs its version number in the PDF files it generates. We can't turn this off. But this means if you run the script and suddenly see all the PDFs as changed when running `git status`, this is likely because your version of Cairo was newer or older than the version a previous committer used. This is okay, but probably a good idea if you check you're on the newest version of Cairo:
+
+- `brew update`
+- `brew upgrade cairo`
