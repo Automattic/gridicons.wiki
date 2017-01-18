@@ -22,7 +22,7 @@ _Note: If something doesn't work, first thing check you have `grunt` and `grunt-
 
 ## Extra Install: to Generate pdf
 
-Gridicons comes with a shell-script that will make highly optimized 1:1 size PDF versions of every SVG found in `svg-min`. These are not automatically make by the grunt script.
+Gridicons comes with a shell-script that will make highly optimized 1:1 size PDF versions of every SVG found in `svg-min`. These are not automatically made by the grunt script.
 
 You need to have CairoSVG installed:
 
