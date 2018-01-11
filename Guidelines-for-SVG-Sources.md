@@ -7,6 +7,7 @@ Here's the current draft for a guideline to write the SVG used in the icon set s
 5. Remove any superfluous `id` or `class` attribute, keep the ones that are semantically meaningful.
 6. Remove any superfluous empty tag and fix any weird nesting.
 7. Make sure the cleaned up SVG still renders as the original.
+8. Note: don't add the transparent rectangle as it will make the icon full black (see [#274](https://github.com/Automattic/gridicons/pull/274)). It's added by the script.
 
 
 ### Tools
