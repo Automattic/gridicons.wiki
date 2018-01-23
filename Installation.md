@@ -10,7 +10,7 @@ This icon set uses some tools to automate the building process. We use two tools
 3. Open Terminal on the Gridicons git just cloned folder.
 4. Type `npm install -g grunt-cli` to install Grunt.
 5. Type `npm install` to install Gridicons build libraries.
-6. Done! Now you can just run `grunt` to build the icons.
+6. Done! Now you can just run `npm run build` to build the icons.
 
 
 ## Troubleshooting
